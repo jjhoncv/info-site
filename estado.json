@@ -13,14 +13,14 @@
     "color": "rojo",
     "emoji": "🔴",
     "motivos": [
-      "«Fase 2 — Portada y proyectos» lleva 41 días de atraso",
+      "«Fase 2 — Portada y proyectos» lleva 42 días de atraso",
       "El PR #64 espera tu revisión hace más de 24 h",
       "El PR #61 espera tu revisión hace más de 24 h"
     ],
     "alertas": [
       {
         "gravedad": "rojo",
-        "texto": "«Fase 2 — Portada y proyectos» lleva 41 días de atraso",
+        "texto": "«Fase 2 — Portada y proyectos» lleva 42 días de atraso",
         "accion": "Decide: achicar el alcance de la fase o reprogramar su fecha"
       },
       {
@@ -36,10 +36,10 @@
         "pr": 61
       }
     ],
-    "diasAtraso": 41,
+    "diasAtraso": 42,
     "pausa": false
   },
-  "actualizado": "2026-12-22T17:54:15.699Z",
+  "actualizado": "2026-12-23T17:47:38.008Z",
   "vencimientos": [
     {
       "secreto": "ANTHROPIC_API_KEY",
